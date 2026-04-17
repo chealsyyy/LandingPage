@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Chealsy Meisy Saraisang | Portofolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="landingpage.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container nav-container">
+    <div class="logo">Chealsyyy<span style="color: #3B82F6;">.dev</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Beranda</a></li>
+      <li><a href="#services">Layanan</a></li>
+      <li><a href="#portfolio">Portofolio</a></li>
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#contact" class="btn-outline-sky">Hubungi</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="badge hero-badge">
+          <i class="fas fa-cloud-sun" style="font-size: 0.8rem;"></i> 
+          <span>crafting digital experiences</span>
+        </div>
+        <h1 class="hero-title">Membangun antarmuka <span>seindah langit</span> & performa setajam kilat</h1>
+        <p class="hero-desc">Halo, saya Chealsy — creative frontend developer & UI specialist. Saya membantu brand & startup menghadirkan identitas digital yang memorable dan konversi tinggi.</p>
+        <div class="btn-group">
+          <a href="#portfolio" class="btn-primary"><i class="fas fa-arrow-down"></i> Lihat karya</a>
+          <a href="#contact" class="btn-secondary"><i class="fas fa-comment"></i> Diskusi proyek</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item"><h3>8+</h3><p>Tahun pengalaman</p></div>
+          <div class="stat-item"><h3>100+</h3><p>Proyek sukses</p></div>
+          <div class="stat-item"><h3>100%</h3><p>Kepuasan klien</p></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="fotocey.jpeg" class="foto">
+        <h3 style="margin-bottom: 0.25rem;">Chealsy Meisy Saraisang</h3>
+        <p style="color: var(--gray-600); font-size: 0.85rem;">Frontend & UI Engineer</p>
+        <div class="tech-stack">
+          <span class="tech">React</span>
+          <span class="tech">Vue</span>
+          <span class="tech">Tailwind</span>
+          <span class="tech">Figma</span>
+        </div>
+        <div style="margin-top: 1rem;">
+          <i class="fas fa-map-marker-alt" style="color: var(--sky-bright);"></i> 
+          <span style="font-size: 0.8rem;">Manado / Remote</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="clients-section">
+    <div class="container clients-row">
+      <div class="client-logo"><i class="fab fa-google"></i> Google Collab</div>
+      <div class="client-logo"><i class="fab fa-microsoft"></i> Nusantara Tech</div>
+      <div class="client-logo"><i class="fas fa-store"></i> WarungKita</div>
+      <div class="client-logo"><i class="fas fa-chart-line"></i> InvesPro</div>
+      <div class="client-logo"><i class="fas fa-gem"></i> Studio Langit</div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="container">
+      <div class="badge"><i class="fas fa-cog"></i> layanan unggulan</div>
+      <h2 class="section-title">Solusi digital dengan <br/>sentuhan biru langit</h2>
+      <p class="section-sub">Setiap proyek dibangun dengan kode bersih, desain modern, dan fokus pada pengalaman pengguna.</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-pen-fancy"></i></div>
+          <h3>UI/UX Design</h3>
+          <p>Wireframe, prototype, design system yang intuitif dan estetik, disesuaikan dengan karakter brand Anda.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-code"></i></div>
+          <h3>Frontend Dev</h3>
+          <p>HTML/CSS, JavaScript modern, React & Vue. Performa tinggi, responsif di semua perangkat.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-rocket"></i></div>
+          <h3>Optimasi Performa</h3>
+          <p>Meningkatkan skor Lighthouse, kecepatan loading, dan SEO teknis agar website Anda unggul.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+          <h3>Mobile First</h3>
+          <p>Desain yang mulus di smartphone, tablet, hingga desktop — tanpa kompromi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="portfolio" style="background: var(--gray-100);">
+    <div class="container">
+      <div class="badge"><i class="fas fa-th-large"></i> portofolio terkini</div>
+      <h2 class="section-title">Proyek yang membawa <br/>warna langit ke dunia nyata</h2>
+      <div class="portfolio-grid">
+        <div class="portfolio-item">
+          <div class="portfolio-img"><i class="fas fa-cloud-moon fa-3x"></i></div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Web App</span>
+            <h3>Langit Dashboard</h3>
+            <p>Platform analitik cuaca & iklim dengan visual data real-time.</p>
+          </div>
+        </div>
+        <div class="portfolio-item">
+          <div class="portfolio-img"><i class="fas fa-store fa-3x"></i></div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">E-commerce</span>
+            <h3>Batavia Store</h3>
+            <p>Desain modern toko online dengan sistem filter cepat & mobile friendly.</p>
+          </div>
+        </div>
+        <div class="portfolio-item">
+          <div class="portfolio-img"><i class="fas fa-landmark fa-3x"></i></div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">Company Profile</span>
+            <h3>Pesona Nusantara Travel</h3>
+            <p>Landing page memukau dengan animasi halus dan konversi tinggi.</p>
+          </div>
+        </div>
+        <div class="portfolio-item">
+          <div class="portfolio-img"><i class="fas fa-graduation-cap fa-3x"></i></div>
+          <div class="portfolio-info">
+            <span class="portfolio-tag">EdTech</span>
+            <h3>Langgeng Academy</h3>
+            <p>Platform kursus online dengan UI interaktif dan sistem modul.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container about-content">
+      <div>
+        <div class="badge"><i class="fas fa-user-astronaut"></i> tentang saya</div>
+        <h2 class="section-title">Kode yang elegan, kolaborasi yang hangat</h2>
+        <p style="color: var(--gray-600); margin-bottom: 1rem;">Saya percaya bahwa desain dan teknologi harus berjalan beriringan. Selama 8 tahun lebih saya telah membantu berbagai klien dari startup hingga UKM membangun kehadiran digital yang kuat. Setiap baris kode saya tulis dengan penuh perhatian terhadap detail dan skalabilitas.</p>
+        <p style="color: var(--gray-600);">Saya selalu mengutamakan komunikasi transparan, deadline tepat, dan hasil yang membanggakan. Mari ciptakan sesuatu yang luar biasa bersama.</p>
+        <div style="margin-top: 2rem;">
+          <a href="#contact" class="btn-primary" style="background: var(--sky-deep);"><i class="fas fa-paper-plane"></i> Mulai kolaborasi</a>
+        </div>
+      </div>
+      <div>
+        <div class="skill-bars">
+          <div class="skill"><div class="skill-info"><span>React / Next.js</span><span>95%</span></div><div class="bar-bg"><div class="bar-fill fill-95"></div></div></div>
+          <div class="skill"><div class="skill-info"><span>JavaScript (ES6+)</span><span>90%</span></div><div class="bar-bg"><div class="bar-fill fill-90"></div></div></div>
+          <div class="skill"><div class="skill-info"><span>HTML5 & CSS3 </span><span>98%</span></div><div class="bar-bg"><div class="bar-fill fill-90" style="width:98%"></div></div></div>
+          <div class="skill"><div class="skill-info"><span>UI/UX Design (Figma)</span><span>88%</span></div><div class="bar-bg"><div class="bar-fill fill-88"></div></div></div>
+          <div class="skill"><div class="skill-info"><span>Performance & SEO</span><span>85%</span></div><div class="bar-bg"><div class="bar-fill fill-85"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background: var(--sky-soft);">
+    <div class="container">
+      <div class="badge"><i class="fas fa-star"></i> testimoni klien</div>
+      <h2 class="section-title">Apa kata mereka tentang <br/>kolaborasi dengan saya</h2>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testi-text">"Chealsy berhasil mengubah tampilan website perusahaan kami menjadi lebih profesional dan modern. Proses pengerjaan cepat, komunikatif, dan hasilnya luar biasa! Konversi meningkat 45%."</p>
+          <div class="testi-author"><div class="author-avatar">GT</div><div><strong>Gracia Tendean</strong><br/><span style="font-size: 0.7rem;">CEO</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testi-text">"Sangat teliti dan punya sense of design yang tinggi. Website portofolio saya jadi sangat elegan. Kode yang dihasilkan bersih dan mudah dikelola. Rekomendasi banget!"</p>
+          <div class="testi-author"><div class="author-avatar">PD</div><div><strong>Prayti Daleno</strong><br/><span style="font-size: 0.7rem;">Creative Director</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p class="testi-text">"Bekerja dengan Chealsy sangat menyenangkan. Dari konsep hingga launch, beliau memberikan masukan berharga. Website toko online kami kini loading super cepat."</p>
+          <div class="testi-author"><div class="author-avatar">MM</div><div><strong>Michael Mamengko</strong><br/><span style="font-size: 0.7rem;">Owner UMKM</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container" id="contact">
+    <div class="cta">
+      <h2>Siap menghadirkan <br/>website impian Anda?</h2>
+      <p>Konsultasi gratis 30 menit untuk membahas visi digital Anda.</p>
+      <a href="chealsysaraisang@gmail.com" class="btn-white"><i class="fas fa-envelope"></i> chealsysaraisang@gmail.com</a>
+      <div style="margin-top: 1.5rem; display: flex; gap: 1rem; justify-content: center;">
+        <a href="https://github.com/chealsyyy/LandingPage.git" style="color: white; font-size: 1.2rem;"><i class="fab fa-github"></i></a>
+        <a href="https://id.linkedin.com/" style="color: white; font-size: 1.2rem;"><i class="fab fa-linkedin"></i></a>
+        <a href="https://www.instagram.com/_chealsys?igsh=MTZyMDhhMXBmMG13eA==" style="color: white; font-size: 1.2rem;"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>Chealsyyy.dev</h4>
+        <p style="font-size: 0.8rem;">Membangun antarmuka digital yang terinspirasi dari langit — bersih, luas, dan penuh potensi.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Jelajahi</h4>
+        <a href="#home">Beranda</a>
+        <a href="#services">Layanan</a>
+        <a href="#portfolio">Portofolio</a>
+        <a href="#about">Tentang</a>
+      </div>
+      <div class="footer-col">
+        <h4>Kontak</h4>
+        <a href="chealsysaraisang@gmail.com"><i class="fas fa-envelope"></i> chealsysaraisang@gmail.com</a>
+        <a href="#"><i class="fab fa-whatsapp"></i> +62 821 9278 1765</a>
+        <a href="#">Manado, Indonesia</a>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2026 Chealsy Saraisang — Langit Digital Portfolio. All rights reserved.
+    </div>
+  </div>
+</footer>
+</body>
+</html>
